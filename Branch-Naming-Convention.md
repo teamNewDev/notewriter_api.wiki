@@ -1,10 +1,11 @@
-###Branch Naming
+
+# Branch Naming
 
 Branches being created should have the following format:
 
 `<issue_type>/<issue_id>/short 3-4 words description`
 
-###Example
+# Example
 
 `chore/111504508/setup-linting-and-formatting`
 
