@@ -1,6 +1,6 @@
 A commit message consists of a **header**, a **body** and a **footer**, separated by a blank line.
 
-Any line of the commit message cannot be longer than **100 characters**! This allows the message to be easier to read on github as well as in various git tools.
+Any line of the commit message cannot be longer than **100 characters**! This allows the message to be easier to read on GitHub as well as in various git tools.
 
 ```
 <type>(<scope>): <subject>
@@ -16,7 +16,7 @@ These rules are adopted from [the AngularJS commit convention](https://docs.goog
 
 ***
 
-The message header is a single line that contains succinct description of the change containing a **type**, an optional **scope** and a **subject**.
+The message header is a single line that contains a succinct description of the change containing a **type**, an optional **scope** and a **subject**.
 
 #####```<type>``` This describes the kind of change that this commit is providing.
 
@@ -32,7 +32,7 @@ The message header is a single line that contains succinct description of the ch
 #####```<subject>``` This is a very short description of the change.
 
 * use imperative, present tense: “change” not “changed” nor “changes”
-* don't capitalize first letter
+* don't capitalize the first letter
 * no dot (.) at the end
 
 #### Message Body
@@ -40,7 +40,7 @@ The message header is a single line that contains succinct description of the ch
 ***
 
 * just as in subject use imperative, present tense: “change” not “changed” nor “changes”
-* includes motivation for the change and contrasts with previous behavior
+* includes motivation for the change and contrasts with the previous behaviour
 
 [http://365git.tumblr.com/post/3308646748/writing-git-commit-messages](http://365git.tumblr.com/post/3308646748/writing-git-commit-messages)
 [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
@@ -49,9 +49,9 @@ The message header is a single line that contains succinct description of the ch
 
 ***
 
-Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes" , or "Delivers" keyword like this:
+"finishes <issue_id>" should be listed on a separate line in the footer like this:
 
-```[(Closes|Fixes|Delivers) #PROJECT_ISSUE_ID]```
+```[(finishes) #PROJECT_ISSUE_ID]```
 
 * Bugs: [Fixes]
 * Chores: [Closes]
@@ -65,4 +65,4 @@ Finished, fixed or delivered stories should be listed on a separate line in the 
 chore(models): setup database models
 - add model file for the rating table
 - add model file for the average rating table
-[Closes #166172464]
+[finishes #13]
