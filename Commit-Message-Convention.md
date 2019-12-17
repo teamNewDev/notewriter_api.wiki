@@ -51,10 +51,10 @@ The message header is a single line that contains succinct description of the ch
 
 Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes" , or "Delivers" keyword like this:
 
-```[(Finishes|Fixes|Delivers) #TRACKER_ISSUE_ID]```
+```[(Closes|Fixes|Delivers) #PROJECT_ISSUE_ID]```
 
 * Bugs: [Fixes]
-* Chores: [Finishes]
+* Chores: [Closes]
 * Features: [Delivers]
 
 #### Message Example
@@ -62,7 +62,7 @@ Finished, fixed or delivered stories should be listed on a separate line in the 
 ***
 
 ```
-feat(models): setup database models
+chore(models): setup database models
 - add model file for the rating table
 - add model file for the average rating table
-[Delivers #166172464]
+[Closes #166172464]
