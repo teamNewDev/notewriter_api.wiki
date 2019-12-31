@@ -1,10 +1,10 @@
 #### PR Naming
 
-```#<issue-id> issue description```
+```issue description```
 
 #### Example
 
-```#13 Build HQ for meetings```
+```Build HQ for meetings```
 
 #### PR Description Template (Markdown)
 
